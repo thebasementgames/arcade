@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Basement Arcade</title>
+    <style>
+        /* Arcade Theme Styles */
+        body {
+            background-color: #111;
+            color: #fff;
+            font-family: 'Courier New', Courier, monospace;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: #ff0055;
+            padding: 20px;
+            border-bottom: 5px solid #00ffcc;
+            box-shadow: 0px 4px 15px rgba(0, 255, 204, 0.5);
+        }
+
+        h1 {
+            font-size: 3em;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: #ffff00;
+            text-shadow: 2px 2px #000;
+        }
+
+        h2 {
+            color: #00ffcc;
+            font-size: 2em;
+            margin-top: 40px;
+            border-bottom: 2px dashed #00ffcc;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .game-card {
+            background-color: #222;
+            border: 3px solid #ffff00;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+            transition: transform 0.2s;
+        }
+
+        .game-card:hover {
+            transform: scale(1.05);
+            border-color: #ff0055;
+            box-shadow: 0px 0px 15px #ff0055;
+        }
+
+        .price-box {
+            background-color: #00ffcc;
+            color: #000;
+            font-weight: bold;
+            padding: 15px;
+            font-size: 1.5em;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+
+        footer {
+            margin-top: 50px;
+            padding: 20px;
+            background-color: #222;
+            color: #888;
+            border-top: 2px solid #ff0055;
+        }
+
+        /* Blinking text effect for the open sign */
+        .blink {
+            animation: blinker 1.5s linear infinite;
+            color: #00ff00;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+
+        @keyframes blinker {
+            50% { opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🎮 The Basement Arcade 🕹️</h1>
+        <p class="blink">STATUS: WE ARE OPEN!</p>
+    </header>
+
+    <div class="container">
+        <p>Welcome to the coolest DIY arcade in town! Inspired by Caine's Arcade, everything here is built by hand with cardboard, tape, and a lot of imagination.</p>
+
+        <h2>Featured Games</h2>
+
+        <div class="game-card">
+            <h3>🏀 The Cardboard Hoops</h3>
+            <p>Test your aim! Sink 3 ping-pong balls into the cups to win a medium prize.</p>
+        </div>
+
+        <div class="game-card">
+            <h3>⚽ Tabletop Foosball</h3>
+            <p>Made with shoeboxes and wooden skewers. Challenge a friend to a 1-on-1 match!</p>
+        </div>
+
+        <div class="game-card">
+            <h3>🎯 The Claw Machine</h3>
+            <p>Use our homemade pulley system to drop the claw and grab a toy.</p>
+        </div>
+
+        <div class="price-box">
+            🎟️ FUN PASS: $1 for 4 Tokens | $2 for a Fun Pass (500 Plays!) 🎟️
+        </div>
+    </div>
+
+    <footer>
+        <p>Location: Downstairs in the Basement. Knock 3 times!</p>
+        <p>&copy; 2026 Basement Arcade Productions</p>
+    </footer>
+
+</body>
+</html>
